@@ -1,0 +1,123 @@
+.exam-section-wrapper {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.exam-section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #ffd700;
+  margin-bottom: 1.5rem;
+  font-family: "Georgia", serif;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.8);
+}
+.exam-switcher-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start; /* This prevents height syncing */
+  gap: 2rem;
+  justify-content: center;
+}
+.exam-block {
+  transition: all 0.4s ease;
+  border-radius: 12px;
+  color: white;
+  padding: 1rem;
+  width: 45%;
+  min-width: 300px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.exam-block.compact {
+  min-height: 100px;
+}
+
+.exam-block.expanded.school {
+  background: linear-gradient(to bottom, #1a237e, #283593);
+  box-shadow: 0 0 10px rgba(100, 149, 237, 0.4),
+    0 0 20px rgba(100, 149, 237, 0.3), 0 0 30px rgba(100, 149, 237, 0.2);
+}
+
+.exam-block.expanded.uni {
+  background: linear-gradient(to bottom, #4a148c, #6a1b9a);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.4), 0 0 20px rgba(255, 215, 0, 0.3),
+    0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+.exam-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffd54f;
+  font-family: "Georgia", serif;
+  cursor: pointer;
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.3s ease;
+}
+
+.exam-header img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.exam-header:hover {
+  background-color: rgba(255, 215, 0, 0.1);
+}
+
+.exam-slider {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: max-height 0.4s ease, opacity 0.4s ease, transform 0.4s ease;
+  padding: 0 10px;
+}
+
+.exam-slider.open {
+  max-height: 500px;
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: 10px;
+}
+
+.exam-option {
+  margin: 8px 0;
+  font-size: 16px;
+  background: transparent;
+  box-shadow: 0 1px 2px rgba(0, 0, 0);
+  background: rgb(0, 0, 0, 0.3);
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #ddd;
+  transition: background 0.2s;
+  animation: fadeSlideDown 0.3s ease forwards;
+}
+
+.exam-option:hover {
+  background: #333;
+}
+
+@keyframes fadeSlideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

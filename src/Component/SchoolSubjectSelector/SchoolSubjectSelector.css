@@ -1,0 +1,59 @@
+.subject-selector-wrapper {
+  background: linear-gradient(to right, #1a237e, #4a148c);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 2rem auto;
+  color: white;
+  box-shadow: 0 1px 7px rgba(0, 0, 0, 0.4);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.subject-header {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #f5f5f5;
+  text-shadow:
+    0 0 4px #dbdbdb48,
+    0 0 4px #fff8c477;
+}
+
+.subject-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.subject-card {
+  flex: 1;
+  background-color: transparent;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.8);
+  background-color: transparent;
+}
+
+.subject-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.8rem;
+  border: 3px solid #ffffff;
+  filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.5));
+}
+
+.subject-card p {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #f0f0f0;
+}

@@ -1,0 +1,40 @@
+.result-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg,#0b1b3b,#1a237e);
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.result-card {
+  background: linear-gradient(to right,#0f1649,#12204a);
+  padding: 28px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  width: 90%;
+  max-width: 520px;
+}
+
+.result-summary { font-size: 1.1rem; margin: 10px 0; }
+.result-summary .good { color: #22c55e; font-weight: 700; }
+.result-summary .bad { color: #ef4444; font-weight: 700; }
+
+.result-percent {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin: 18px 0;
+  color: #ffd54f;
+}
+
+.result-actions { display:flex; gap:12px; justify-content:center; }
+.result-actions button {
+  background: #ffd54f;
+  color: #000;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,37 @@
+.header {
+  width: 100%;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #1a237e, #4a148c);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.user-name {
+  color: #ffd700;
+  font-size: 18px;
+  font-weight: 600;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+.logo {
+  height: 70px;
+  filter: drop-shadow(0 0 4px rgba(255, 215, 0, 0.6));
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ffd700;
+  transition: transform 0.2s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}

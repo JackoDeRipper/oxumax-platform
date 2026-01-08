@@ -1,0 +1,58 @@
+.intro-audio-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  background-color: #0f172a; /* dark navy */
+  color: #e2e8f0; /* light gray */
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.intro-text {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  max-width: 600px;
+}
+
+.audio-player {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+.play-toggle {
+  background-color: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.play-toggle:hover {
+  background-color: #0284c7;
+}
+
+.audio-info {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.audio-info input[type="range"] {
+  flex: 1;
+  accent-color: #0ea5e9;
+}

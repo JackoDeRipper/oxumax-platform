@@ -1,0 +1,26 @@
+/* PrivacyPolicy.css */
+.privacy-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: sans-serif;
+  line-height: 1.7;
+}
+
+.privacy-container h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.privacy-container h2 {
+  font-size: 22px;
+  margin-top: 30px;
+}
+
+.privacy-container ul {
+  margin-left: 20px;
+}
+
+.privacy-container a {
+  color: #0077cc;
+}

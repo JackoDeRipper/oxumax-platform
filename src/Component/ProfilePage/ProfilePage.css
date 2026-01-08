@@ -1,0 +1,82 @@
+.profile-page-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profile-name {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.profile-email {
+  color: white;
+}
+
+#AvatarInProfilePage{
+    height: 200px;
+    width: auto;
+}
+
+.profile-stats h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.stats-box,
+.stats-section {
+  border: #ffffff 1px solid;
+  padding: 0 0px 15px 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.stats-box p,
+.stats-section p {
+  margin: 5px 0;
+}
+
+.stats-box span,
+.stats-section span {
+  font-weight: bold;
+}
+
+.profile-settings {
+  margin-top: 30px;
+}
+
+.settings-btn,
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  border: solid #822a26 0.5px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.settings-btn {
+  background: transparent;
+  color: white;
+  border: solid #ffffff 0.5px;
+}
+
+.logout-btn {
+  background: #ff0f0291;
+  color: white;
+  border: solid black 0.5px;
+}

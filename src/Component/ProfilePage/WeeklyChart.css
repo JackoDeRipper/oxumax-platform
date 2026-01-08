@@ -1,0 +1,33 @@
+.weekly-chart {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.chart-bars {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.bar-container {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.bar {
+  width: 18px;
+  background: linear-gradient(180deg, #4a148c, #1a237e, #0d1b2a);
+  border-radius: 10px;
+  border: 1px white solid;
+  transition: 0.4s ease;
+}
+
+.bar-label {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}

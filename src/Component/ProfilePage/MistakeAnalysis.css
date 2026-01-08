@@ -1,0 +1,22 @@
+.mistake-card {
+  background: rgba(255, 0, 0, 0.08);
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 60, 60, 0.3);
+  backdrop-filter: blur(6px);
+}
+
+.mistake-card span {
+  font-weight: bold;
+  color: #ff6b6b;
+}
+
+.mistake-tip {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: #ffbaba;
+}
